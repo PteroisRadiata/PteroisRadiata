@@ -40,7 +40,6 @@ Solving real-world problems using SCIENCE!
 ---
 
 ### ⚙️ Tools & Systems
-![FAISS](https://img.shields.io/badge/FAISS-000000?style=for-the-badge)
 ![Streamlit](https://img.shields.io/badge/streamlit-%23FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=black)
 ![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
